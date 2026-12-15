@@ -29,11 +29,6 @@ rev = "56705e2"
 hash = "7c84fff414a652c86c44523dbb08026f"
 
 [[plugin.deps]]
-use = "boydaihungst/gvfs"
-rev = "c92953c"
-hash = "d1e8d33ed36d339d5588f036dc3a9204"
-
-[[plugin.deps]]
 use = "ndtoan96/ouch"
 rev = "596b666"
 hash = "c2f4f4aca257dcceafa9e3b828dbf1c9"

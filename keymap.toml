@@ -27,20 +27,6 @@ keymap = [
 
 
   # =======================
-  # GVFS相关操作
-  # =======================
-  { on = [ "M", "m" ], run = "plugin gvfs -- select-then-mount --jump", desc = "选择设备挂载并跳转" },
-  { on = [ "M", "R" ], run = "plugin gvfs -- remount-current-cwd-device", desc = "重新挂载当前目录的设备" },
-  { on = [ "M", "u" ], run = "plugin gvfs -- select-then-unmount --eject", desc = "卸载并弹出设备" },
-  { on = [ "M", "U" ], run = "plugin gvfs -- select-then-unmount --eject --force", desc = "强制卸载并弹出设备" },
-  { on = [ "M", "a" ], run = "plugin gvfs -- add-mount", desc = "添加挂载URI" },
-  { on = [ "M", "e" ], run = "plugin gvfs -- edit-mount", desc = "编辑挂载URI" },
-  { on = [ "M", "r" ], run = "plugin gvfs -- remove-mount", desc = "移除挂载URI" },
-  { on = [ "G", "m" ], run = "plugin gvfs -- jump-to-device --automount", desc = "跳转到设备挂载点" },
-  { on = [ "`", "`" ], run = "plugin gvfs -- jump-back-prev-cwd", desc = "跳回上一个目录" },
-
-
-  # =======================
   # 书签 (yamb)
   # =======================
   { on = "[", run = "plugin yamb -- save", desc = "保存当前位置为书签" },
@@ -237,7 +223,7 @@ keymap = [
   # =======================
   # 挂载硬盘
   # =======================
-  { on  = ["M","p"],run = "plugin mount", desc = "挂载硬盘" },
+  { on = "M", run = "plugin mount", desc = "挂载硬盘" },
   
 
   # =======================
