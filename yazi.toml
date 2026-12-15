@@ -11,6 +11,8 @@ show_symlink = true
 [preview]
 wrap = "yes"
 image_filter = "lanczos3"
+max_width = 3000
+max_height = 3000
 
 
 [plugin]
