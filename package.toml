@@ -1,22 +1,22 @@
 [[plugin.deps]]
 use = "boydaihungst/mediainfo"
-rev = "f1cec0b"
-hash = "3dece6f30d75e80782c9851e5016dcf"
+rev = "f6e4760"
+hash = "2e5f304ed0050672e38afeef8230c47"
 
 [[plugin.deps]]
 use = "yazi-rs/plugins:full-border"
-rev = "e0bbd20"
+rev = "a2dbdf0"
 hash = "17ebde15c4349f90aedbc45984b98db2"
 
 [[plugin.deps]]
 use = "yazi-rs/plugins:mount"
-rev = "e0bbd20"
-hash = "ba1a606728adb75b091b6eaf3fd60372"
+rev = "a2dbdf0"
+hash = "87c6735e90fec4b6d8aca02451dde8a6"
 
 [[plugin.deps]]
 use = "Rolv-Apneseth/starship"
-rev = "ea92cf4"
-hash = "9776f378459072b6c2875eae5addc49d"
+rev = "db3526e"
+hash = "31bd1e023226858a6dbb683b54eff1ba"
 
 [[plugin.deps]]
 use = "Ape/simple-status"
@@ -50,7 +50,7 @@ hash = "3c66d95bf63fa16178e98967fbae9429"
 
 [[plugin.deps]]
 use = "yazi-rs/plugins:smart-enter"
-rev = "e0bbd20"
+rev = "a2dbdf0"
 hash = "187cc58ba7ac3befd49c342129e6f1b6"
 
 [[plugin.deps]]
@@ -60,7 +60,7 @@ hash = "b196b90e3fecda291756a3f795f0746b"
 
 [[plugin.deps]]
 use = "AminurAlam/yazi-plugins:preview-typst"
-rev = "72bdb41"
+rev = "d46e17f"
 hash = "b51195fb14479a22751230b638830097"
 
 [[plugin.deps]]
@@ -70,10 +70,10 @@ hash = "da4534745930e827a44d4585bbd965eb"
 
 [[flavor.deps]]
 use = "yazi-rs/flavors:dracula"
-rev = "1183892"
-hash = "40136c9a02e166067a36d9ad618887f2"
+rev = "38c08d8"
+hash = "4879c0dfb12f728c92c09e8749728f6f"
 
 [[flavor.deps]]
 use = "yazi-rs/flavors:catppuccin-mocha"
-rev = "1183892"
-hash = "ce320f877fe709b189433941aba747c4"
+rev = "38c08d8"
+hash = "57d33c9c6107017bf8afc8df186356c5"
